@@ -90,32 +90,7 @@ Third-Year Computer Science Student • Java Backend Developer • AI & Full-Sta
 </p>
 
 ---
-
-## 📌 Featured Projects
-
-> Swap these for your real repos — pin them on your profile too, so they also show up in the pinned-repos grid below this README.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🔋 Project Name</h4>
-      <p>One or two lines: what it does, the problem it solves, and the scale/impact if relevant.</p>
-      <img src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-      <img src="https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-      <br/><a href="#">🔗 View Repo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📱 Another Project</h4>
-      <p>One or two lines: what it does, the problem it solves, and the scale/impact if relevant.</p>
-      <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-      <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-      <br/><a href="#">🔗 View Repo</a>
-    </td>
-  </tr>
-</table>
-
----
-
+    
 ## 🧠 Interests & Currently Exploring
 
 `Backend Architecture` `Distributed Systems` `AI Agent Systems` `Event-Driven Architecture`
