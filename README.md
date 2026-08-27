@@ -6,8 +6,8 @@
 
 Building scalable backend systems and intelligent decision-making architectures.
 
-[![GitHub](https://img.shields.io/badge/GitHub-cs1m2414238-181717?style=for-the-badge\&logo=github)](https://github.com/cs1m2414238)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Priyanshu_Sharma-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/priyanshu-sharma-b85b8a335/)
+[![GitHub](https://img.shields.io/badge/GitHub-cs1m2414238-181717?style=for-the-badge&logo=github)](https://github.com/cs1m2414238)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Priyanshu_Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-sharma-b85b8a335/)
 
 </div>
 
@@ -15,14 +15,14 @@ Building scalable backend systems and intelligent decision-making architectures.
 
 ## 🚀 Backend & AI Focus
 
-```text
+<pre>
 Backend Systems      ██████████████████
 Java / Spring Boot   ██████████████████
 AI & Decision Logic  ███████████████
 Database Design      █████████████
 REST APIs            █████████████
 System Architecture  ████████████
-```
+</pre>
 
 I specialize in engineering systems that:
 
@@ -119,14 +119,14 @@ Data-driven logistics platform with real-time fleet analytics and operational da
 
 # 🧠 Core Expertise
 
-```
+<pre>
 Backend Architecture    ✓
 Distributed Systems     ✓
 AI Agent Design         ✓
 Database Optimization   ✓
 Real-Time Processing    ✓
 System Design           ✓
-```
+</pre>
 
 ---
 
@@ -178,9 +178,9 @@ System Design           ✓
 
 ## 🌐 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Priyanshu_Sharma-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/priyanshu-sharma-b85b8a335/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Priyanshu_Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-sharma-b85b8a335/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-cs1m2414238-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/cs1m2414238)
+[![GitHub](https://img.shields.io/badge/GitHub-cs1m2414238-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cs1m2414238)
 
 ---
 
