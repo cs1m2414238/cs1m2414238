@@ -6,7 +6,7 @@ Third-Year Computer Science Student • Java Backend Developer • AI & Full-Sta
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=760&lines=Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+GraphQL;AI%2FML+%7C+XGBoost+%7C+Gemini+%7C+Agentic+Workflows;REST+APIs+%7C+Docker+%7C+GCP+%7C+System+Design;Building+Scalable+Real-World+Systems"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Java+%7C+Spring+Boot+%7C+GraphQL;AI%2FML+%7C+Agentic+Systems;Docker+%7C+GCP+%7C+System+Design;Building+Scalable+Real-World+Systems"
     alt="Typing SVG"
   />
 </p>
