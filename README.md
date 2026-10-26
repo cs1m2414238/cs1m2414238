@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Priyanshu Sharma 👋</h1>
 
 <h3 align="center">
-Third-Year Computer Science Student • Java Backend Developer • AI & Full-Stack Systems
+  Java Backend Developer • AI & Full-Stack Systems
 </h3>
 
 <p align="center">
@@ -22,7 +22,6 @@ Third-Year Computer Science Student • Java Backend Developer • AI & Full-Sta
 
 ## 🧑‍💻 About Me
 
-- 🎓 Third-year **B.Tech Computer Science & Engineering** student at **PSIT Kanpur**
 - 💻 Primarily focused on **Java backend development** and scalable application architecture
 - ⚙️ Building systems using **Spring Boot, REST APIs, PostgreSQL, React, and cloud technologies**
 - 🤖 Exploring **AI agents, intelligent decision systems, and AI-integrated backend architectures**
