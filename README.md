@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi there, I'm Priyanshu Sharma 👋</h1>
 
 <h3 align="center">
@@ -15,6 +16,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-cs1m2414238-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cs1m2414238)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Priyanshu_Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-sharma-b85b8a335/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://priyanshu-sharma-portfolio.web.app/)
 
 </p>
 
@@ -88,7 +90,7 @@
 </p>
 
 ---
-    
+
 ## 🧠 Interests & Currently Exploring
 
 `Backend Architecture` `Distributed Systems` `AI Agent Systems` `Event-Driven Architecture`
@@ -146,6 +148,10 @@ Right now, going deeper on: advanced Spring Boot, transaction management, AI age
 
 <a href="https://github.com/cs1m2414238">
   <img src="https://img.shields.io/badge/GitHub-cs1m2414238-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://priyanshu-sharma-portfolio.web.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit_Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 </p>
