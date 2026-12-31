@@ -1,172 +1,25 @@
+## Hi, I'm Priyanshu Sharma 👋
 
-<h1 align="center">Hi there, I'm Priyanshu Sharma 👋</h1>
+Computer Science undergraduate building backend systems,
+AI agents, and full-stack applications.
 
-<h3 align="center">
-  Java Backend Developer • AI & Full-Stack Systems
-</h3>
+- ⚡ Building **Vidyut** — AI-powered EV charging and journey planning.
+- 💻 Building **CodeWill** — coding and real-world software engineering platform.
+- 🔬 Researching **Auditor** — LLM reliability and hallucination detection.
+- 🌱 Contributing to open-source projects.
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=650&lines=Java+%7C+Spring+Boot+%7C+GraphQL;AI%2FML+%7C+Agentic+Systems;Docker+%7C+GCP+%7C+System+Design;Building+Scalable+Real-World+Systems"
-    alt="Typing SVG"
-  />
-</p>
+[Portfolio](https://priyanshu-sharma-portfolio.web.app/) ·
+[LinkedIn](https://www.linkedin.com/in/priyanshu-sharma-b85b8a335/)
 
-<p align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-cs1m2414238-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cs1m2414238)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Priyanshu_Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-sharma-b85b8a335/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://priyanshu-sharma-portfolio.web.app/)
-
-</p>
+[![Tech Stack](https://skillicons.dev/icons?i=java,spring,python,rust,ts,react,postgres,docker,gcp,git,linux)](https://skillicons.dev)
 
 ---
 
-## 🧑‍💻 About Me
-
-- 💻 Primarily focused on **Java backend development** and scalable application architecture
-- ⚙️ Building systems using **Spring Boot, REST APIs, PostgreSQL, React, and cloud technologies**
-- 🤖 Exploring **AI agents, intelligent decision systems, and AI-integrated backend architectures**
-- 🧠 Strengthening **Data Structures & Algorithms, Core Java, OOP, SQL, and System Design**
-- ☁️ Learning cloud-native development using **Docker and Google Cloud**
-- 🌱 Project-driven learner focused on converting concepts into working systems
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
-
-### Backend & APIs
-
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
-
-### Frontend & Mobile
-
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
-
-### Databases & Data
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-### AI & Analytics
-
-<p>
-  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/XGBoost-0066CC?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI_Agents-7B61FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-</p>
-
-### Tools & Cloud
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-</p>
-
----
-
-## 🧠 Interests & Currently Exploring
-
-`Backend Architecture` `Distributed Systems` `AI Agent Systems` `Event-Driven Architecture`
-`Microservices` `Real-Time / Stream Processing` `Database & System Design` `Cloud-Native Apps`
-
-Right now, going deeper on: advanced Spring Boot, transaction management, AI agent orchestration, and backend performance optimization.
-
----
-
-## 📊 GitHub Stats
+### GitHub Activity
 
 <p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=cs1m2414238&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=cs1m2414238&layout=compact&hide_border=true&langs_count=8"
-  />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=cs1m2414238&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cs1m2414238&layout=compact&hide_border=true&theme=transparent"/>
 </p>
 
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=cs1m2414238&hide_border=true"
-  />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=cs1m2414238&hide_border=true&area=true"
-  />
-</p>
-
----
-
-## 🤝 Open To
-
-`Backend Engineering Internships` `Software Engineering Internships` `AI Systems Development`
-`Research Internships` `Java / Spring Boot Development` `Open-Source Contributions`
-
----
-
-## 📫 Let's Connect
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/priyanshu-sharma-b85b8a335/">
-  <img src="https://img.shields.io/badge/LinkedIn-Priyanshu_Sharma-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/cs1m2414238">
-  <img src="https://img.shields.io/badge/GitHub-cs1m2414238-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://priyanshu-sharma-portfolio.web.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit_Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-</p>
-
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=cs1m2414238&label=Profile%20Views&color=2F80ED&style=flat"
-    alt="Profile Views"
-  />
-</p>
-
----
-
-<p align="center">
-
-### `Build • Learn • Optimize • Scale`
-
-</p>
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=cs1m2414238&theme=github-compact&hide_border=true&hide_title=true&area=true)](https://github.com/cs1m2414238)
