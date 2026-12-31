@@ -3,7 +3,7 @@
 Computer Science undergraduate building backend systems,
 AI agents, and full-stack applications.
 
-- ⚡ Building **Vidyut** — AI-powered EV charging and journey planning.
+- ⚡ Building **[Vidyut](https://vidyut1-1.web.app/)** — AI-powered EV charging and journey planning.
 - 💻 Building **CodeWill** — coding and real-world software engineering platform.
 - 🔬 Researching **Auditor** — LLM reliability and hallucination detection.
 - 🌱 Contributing to open-source projects.
@@ -11,7 +11,7 @@ AI agents, and full-stack applications.
 [Portfolio](https://priyanshu-sharma-portfolio.web.app/) ·
 [LinkedIn](https://www.linkedin.com/in/priyanshu-sharma-b85b8a335/)
 
-[![Tech Stack](https://skillicons.dev/icons?i=java,spring,python,rust,ts,react,postgres,docker,gcp,git,linux)](https://skillicons.dev)
+[![Tech Stack](https://skillicons.dev/icons?i=java,spring,python,rust,js,ts,react,postgres,docker,gcp,aws,git,linux)](https://skillicons.dev)
 
 ---
 
